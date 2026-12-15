@@ -2,6 +2,8 @@
 
 **Stand up your own single-host AI substrate in a weekend. One small box. Real tools. No data center.**
 
+[Project page](https://the40thieves.dev/own-the-house/) · [Getting started](#quickstart) · [Issues](https://github.com/The-40-Thieves/own-the-house/issues)
+
 You rent the model. You own the house. This repo is the buildable companion to that idea: a guided runbook that takes you from an empty cloud instance to a locked-down box running a model gateway, a coding agent, a handful of tools, and a memory that compounds — the part of an AI setup that stays yours when the models change.
 
 It is designed to be **run with an AI agent**. Hand the repo to Claude, ChatGPT, Gemini, Grok, or a local model and have it walk you through, one verified step at a time. Start with **[AGENTS.md](./AGENTS.md)**.
