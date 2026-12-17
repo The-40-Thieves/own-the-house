@@ -1,5 +1,7 @@
 # own-the-house
 
+[![own-the-house project overview](https://the40thieves.dev/og/card/own-the-house.svg?v=glass-1)](https://the40thieves.dev/own-the-house/)
+
 **Stand up your own single-host AI substrate in a weekend. One small box. Real tools. No data center.**
 
 [Project page](https://the40thieves.dev/own-the-house/) · [Getting started](#quickstart) · [Issues](https://github.com/The-40-Thieves/own-the-house/issues)
