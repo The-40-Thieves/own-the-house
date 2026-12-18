@@ -4,7 +4,7 @@
 
 **Stand up your own single-host AI substrate in a weekend. One small box. Real tools. No data center.**
 
-[Project page](https://the40thieves.dev/own-the-house/) · [Getting started](#quickstart) · [Issues](https://github.com/The-40-Thieves/own-the-house/issues)
+[Project page](https://the40thieves.dev/own-the-house/) · [Runbook](https://docs.the40thieves.dev/own-the-house) · [Getting started](#quickstart) · [Issues](https://github.com/The-40-Thieves/own-the-house/issues)
 
 You rent the model. You own the house. This repo is the buildable companion to that idea: a guided runbook that takes you from an empty cloud instance to a locked-down box running a model gateway, a coding agent, a handful of tools, and a memory that compounds — the part of an AI setup that stays yours when the models change.
 
@@ -26,6 +26,8 @@ The box is free (Oracle Always Free ARM) or a few euros a month (Hetzner). The o
 ---
 
 ## Quickstart
+
+Review [host provisioning](https://docs.the40thieves.dev/own-the-house/00-provision-oci) before renting a machine. Check the SSH and Tailscale prerequisites in [Lock the edge](https://docs.the40thieves.dev/own-the-house/01-lock-the-edge) before configuring the gateway.
 
 You don't run these in order by hand — you give them to your agent and let it guide you. But here's the shape:
 
