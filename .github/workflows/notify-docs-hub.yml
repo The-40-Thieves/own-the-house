@@ -1,0 +1,27 @@
+name: Notify docs hub
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'docs/**'
+
+permissions: {}
+
+jobs:
+  notify:
+    if: github.repository == 'The-40-Thieves/own-the-house' && !github.event.deleted
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      # Mintlify reads docs directly from main. No checkout or generated branch is needed.
+      - name: Tell the docs hub to sync
+        env:
+          GH_TOKEN: ${{ secrets.DOCS_HUB_DISPATCH_TOKEN }}
+        run: |
+          set -euo pipefail
+          if [ -z "${GH_TOKEN}" ]; then
+            echo "::warning::Docs dispatch token unavailable. The scheduled hub sync remains active."
+            exit 0
+          fi
+          gh api --method POST repos/suavecito585/docs/dispatches -f event_type=docs-updated
