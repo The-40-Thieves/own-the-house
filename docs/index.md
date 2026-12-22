@@ -33,7 +33,7 @@ The build is designed to be run with an AI assistant as your guide, one verified
 | 3    | [Add an agent and tools](/03-agent-and-tools) | `agent/`                |
 | 4    | [Give it memory](/04-memory)                  | `memory/`               |
 
-Check each step with `scripts/preflight.sh` before you move to the next one.
+Run the first preflight on the box after Step 1. From the repository root, run `bash scripts/preflight.sh`. The checks depend on the mesh and firewall you just configured. A message that LiteLLM is not running is expected before Step 2. Resolve any `[FAIL]` lines and rerun the check before continuing. Repeat it after each later step.
 
 ## Read before you build
 
